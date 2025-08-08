@@ -23,7 +23,8 @@ public class GetTest {
 		int statusCode = response.statusCode();
 		Assert.assertEquals(statusCode, 201);
 	}
-	
+
+	//This is using static imports
 	@Test
 	public void test2() {
 		given()
